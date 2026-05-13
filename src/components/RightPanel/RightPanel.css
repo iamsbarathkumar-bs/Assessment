@@ -1,0 +1,19 @@
+.right-panel {
+  width: 320px;
+  height: 100vh;
+  position: fixed;
+  right: 0;
+  top: 0;
+  padding: 40px;
+  background-color: var(--bg-color);
+  overflow-y: auto;
+}
+
+/* Hide scrollbar for cleaner UI but keep functionality */
+.right-panel::-webkit-scrollbar {
+  display: none;
+}
+.right-panel {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

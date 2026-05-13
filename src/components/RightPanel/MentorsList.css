@@ -1,0 +1,59 @@
+.mentors-widget {
+  margin-bottom: 40px;
+}
+
+.widget-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 24px;
+}
+
+.mentors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mentor-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.mentor-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #f0f0f0;
+}
+
+.avatar-placeholder {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+}
+
+.mentor-info {
+  flex: 1;
+}
+
+.mentor-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.mentor-role {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.mentor-experience {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}

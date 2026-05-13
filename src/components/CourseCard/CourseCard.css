@@ -1,0 +1,143 @@
+.course-card {
+  display: flex;
+  background-color: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.course-card-left {
+  width: 220px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle decorative shape in the background of the left section */
+.course-card-left::after {
+  content: '';
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 100px;
+  height: 100px;
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: rotate(45deg);
+}
+
+.course-icon {
+  margin-bottom: auto;
+  color: #1a1b1e;
+}
+
+.course-dates {
+  margin-bottom: 20px;
+}
+
+.start-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a1b1e;
+  margin-bottom: 4px;
+}
+
+.date-range {
+  display: block;
+  font-size: 14px;
+  color: #4a4d55;
+}
+
+.course-price-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.price-label {
+  font-size: 14px;
+  color: #4a4d55;
+}
+
+.price-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1b1e;
+}
+
+.course-card-right {
+  flex: 1;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.course-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.course-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.course-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.course-description {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 24px;
+  max-width: 400px;
+}
+
+.course-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.course-tags {
+  display: flex;
+  gap: 12px;
+}
+
+.tag {
+  padding: 6px 12px;
+  background-color: #f5f6f8;
+  color: #4a4d55;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.action-btn {
+  width: 40px;
+  height: 40px;
+  background-color: var(--text-main);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s ease;
+}
+
+.action-btn:hover {
+  opacity: 0.9;
+}
