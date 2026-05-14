@@ -86,3 +86,9 @@
 .nav-item.logout:hover {
   color: var(--primary);
 }
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+}

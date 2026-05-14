@@ -59,3 +59,13 @@
   font-size: 14px;
   color: #1a1b1e;
 }
+
+@media (max-width: 768px) {
+  .header {
+    margin-bottom: 24px;
+  }
+  
+  .page-title {
+    font-size: 24px;
+  }
+}

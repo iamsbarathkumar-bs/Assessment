@@ -52,6 +52,26 @@ body {
   margin-right: 320px; /* right panel width */
 }
 
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .main-content {
+    margin-right: 0;
+    border-radius: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+  .main-content {
+    margin-left: 0;
+    padding: 20px;
+    border-radius: 0;
+    min-height: 100vh;
+  }
+}
+
 /* Utilities */
 button {
   cursor: pointer;

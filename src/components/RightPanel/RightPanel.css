@@ -17,3 +17,9 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+
+@media (max-width: 1200px) {
+  .right-panel {
+    display: none;
+  }
+}
